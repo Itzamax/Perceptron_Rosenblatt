@@ -19,7 +19,7 @@ Ce dépôt contient le notebook Jupyter du TP consacré au **Perceptron de Rosen
 
 | Fichier | Description |
 |---|---|
-| `TP_PR.ipynb` | Notebook Jupyter contenant les exercices, les explications et leur implémentation Python. |
+| `Solution TP1 Perceptron Rosenblatt.ipynb` | Notebook Jupyter contenant les exercices, les explications et leur implémentation Python. |
 | `README.md` | Présentation du TP et instructions d'installation et d'exécution. |
 
 ## Organisation des exercices
@@ -45,8 +45,8 @@ Ce dépôt contient le notebook Jupyter du TP consacré au **Perceptron de Rosen
 ### 1. Cloner le dépôt
 
 ```bash
-git clone https://github.com/Itzamax/TP_Perceptron_Rosenblatt
-cd TP_Perceptron_Rosenblatt
+git clone https://github.com/Itzamax/Perceptron_Rosenblatt
+cd Perceptron_Rosenblatt
 ```
 
 Remplacez l'adresse par l'URL de votre propre dépôt GitHub.
